@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Franchetti Lab — Suite di strumenti per fotografi</title>
-<meta name="description" content="Franchetti Lab 0.1: da una fotografia di riferimento a una LUT 3D, applicata a un'intera serie. Applica LUT .cube, 24 look Franchetti Arts in omaggio. Windows 10 e 11, elaborazione locale." />
+<title>Franchetti Lab — suite di strumenti per fotografi: LUT e look</title>
+<meta name="description" content="Franchetti Lab 0.1: crea una LUT 3D da una foto di riferimento e applicala a un'intera serie. 24 look Franchetti Arts, Windows 10/11, elaborazione locale e gratuita." />
 <link rel="canonical" href="https://franchettibiagio.github.io/franchetti-lab-site/" />
 <meta name="theme-color" content="#0b0a0a" />
 <meta name="robots" content="index, follow" />
@@ -14,14 +14,16 @@
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="Franchetti Lab" />
 <meta property="og:url" content="https://franchettibiagio.github.io/franchetti-lab-site/" />
-<meta property="og:title" content="Franchetti Lab — Un riferimento. Tutta la serie." />
-<meta property="og:description" content="Novità 0.1: Copia look, Applica LUT e 24 look Franchetti Arts in omaggio. Per Windows 10 e 11, tutto in locale." />
+<meta property="og:title" content="Franchetti Lab — suite di strumenti per fotografi: LUT e look" />
+<meta property="og:description" content="Crea una LUT 3D da una foto di riferimento e applicala a un'intera serie. 24 look Franchetti Arts, Windows 10/11, tutto in locale." />
 <meta property="og:image" content="https://franchettibiagio.github.io/franchetti-lab-site/assets/og-image.jpg" />
 <meta property="og:image:width" content="1200" />
 <meta property="og:image:height" content="630" />
 <meta property="og:image:alt" content="Franchetti Lab: un riferimento, tutta la serie. 24 look Franchetti Arts in omaggio." />
 <meta property="og:locale" content="it_IT" />
 <meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Franchetti Lab — suite di strumenti per fotografi: LUT e look" />
+<meta name="twitter:description" content="Da una foto di riferimento a una LUT 3D, applicata a un'intera serie. 24 look Franchetti Arts, Windows 10/11, elaborazione locale." />
 <meta name="twitter:image" content="https://franchettibiagio.github.io/franchetti-lab-site/assets/og-image.jpg" />
 
 <link rel="preload" href="assets/fonts/bodoni-moda.woff2" as="font" type="font/woff2" crossorigin />
@@ -41,16 +43,39 @@
   "description": "Da una fotografia di riferimento a una LUT 3D applicata a un'intera serie. Include Copia look, Applica LUT e 24 look Franchetti Arts.",
   "url": "https://franchettibiagio.github.io/franchetti-lab-site/",
   "downloadUrl": "https://apps.microsoft.com/detail/9P7P6ZQK32ZG",
+  "installUrl": "https://apps.microsoft.com/detail/9P7P6ZQK32ZG",
+  "softwareHelp": "https://franchettibiagio.github.io/franchetti-lab-site/guida.html",
   "sameAs": [
-    "https://apps.microsoft.com/detail/9P7P6ZQK32ZG"
+    "https://apps.microsoft.com/detail/9P7P6ZQK32ZG",
+    "https://github.com/FranchettiBiagio/franchetti-lab-site",
+    "https://franchettibiagio.github.io/franchetti-lab-site/"
   ],
   "image": "https://franchettibiagio.github.io/franchetti-lab-site/assets/og-image.jpg",
-  "screenshot": "https://franchettibiagio.github.io/franchetti-lab-site/assets/lab-copia-look.png",
+  "screenshot": [
+    "https://franchettibiagio.github.io/franchetti-lab-site/assets/lab-copia-look.png",
+    "https://franchettibiagio.github.io/franchetti-lab-site/assets/lab-elaborazione.png",
+    "https://franchettibiagio.github.io/franchetti-lab-site/assets/lab-inclusi.png"
+  ],
+  "featureList": [
+    "Copia look da una foto di riferimento",
+    "LUT 3D 17³ in formato Adobe Cube",
+    "Applica LUT .cube a un'intera serie",
+    "24 look Franchetti Arts Serie Lab",
+    "Modello di colore Oklab",
+    "Elaborazione locale, senza account"
+  ],
+  "license": "Proprietary freeware — free for personal and commercial use; resale not allowed",
+  "isAccessibleForFree": true,
   "offers": {
     "@type": "Offer",
     "price": "0",
     "priceCurrency": "EUR",
     "availability": "https://schema.org/InStock"
+  },
+  "author": {
+    "@type": "Person",
+    "name": "Biagio Franchetti",
+    "url": "https://github.com/FranchettiBiagio"
   },
   "publisher": {
     "@type": "Organization",
@@ -100,14 +125,14 @@
   <!-- ================================================================ apertura -->
   <section class="apertura" id="top" aria-labelledby="titolo-apertura">
     <div class="apertura__fondo" aria-hidden="true">
-      <img src="assets/vetrina/hero.jpg" alt="" width="2400" height="1500" />
+      <img src="assets/vetrina/hero.jpg" alt="Set fotografico con luce calda: la fotografia di riferimento da cui nasce il look" width="2400" height="1500" />
     </div>
     <div class="apertura__velo" aria-hidden="true"></div>
 
     <div class="contenitore apertura__griglia">
       <div class="apertura__testo">
         <p class="occhiello occhiello--chiaro"><span class="occhiello__linea"></span>Novità 0.1 · Windows 10 e 11</p>
-        <h1 class="display" id="titolo-apertura">Un riferimento.<br /><em>Tutta la serie.</em></h1>
+        <h1 class="display" id="titolo-apertura">Franchetti Lab<br /><em>suite di strumenti per fotografi</em></h1>
         <p class="apertura__frase">
           Franchetti Lab legge una fotografia di riferimento, ne ricava una LUT 3D
           e la applica a un'intera serie. Oppure usa una LUT che hai già:
@@ -599,7 +624,7 @@
   <!-- ================================================================ cinema -->
   <section class="fascia" aria-labelledby="titolo-fascia">
     <div class="fascia__fondo" aria-hidden="true">
-      <img src="assets/vetrina/set-cinema.jpg" alt="" width="1800" height="760" loading="lazy" />
+      <img src="assets/vetrina/set-cinema.jpg" alt="Look cinematografico applicato a una serie di fotografie" width="1800" height="760" loading="lazy" />
     </div>
     <div class="fascia__velo" aria-hidden="true"></div>
     <div class="contenitore fascia__testo">
